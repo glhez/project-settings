@@ -67,19 +67,19 @@
 
     <!-- boms -->
     <dep.log4j-bom.version>2.26.1</dep.log4j-bom.version>
-    <dep.jackson-bom.version>3.3.0</dep.jackson-bom.version>
+    <dep.jackson-bom.version>3.3.1</dep.jackson-bom.version>
 
     <!-- build time only -->
-    <dep.error-prone.version>2.53.0</dep.error-prone.version>
+    <dep.error-prone.version>2.54.0</dep.error-prone.version>
     <dep.nullaway.version>0.14.4</dep.nullaway.version>
 
     <!-- test framework -->
     <dep.junit-bom.version>6.1.3</dep.junit-bom.version>
     <dep.mockito-core.version>5.25.0</dep.mockito-core.version>
     <dep.assertj-core.version>3.27.7</dep.assertj-core.version>
-    <dep.memoryfilesystem.version>2.8.4</dep.memoryfilesystem.version>
+    <dep.memoryfilesystem.version>2.8.5</dep.memoryfilesystem.version>
     <dep.json-unit.version>6.4.1</dep.json-unit.version>
-    <dep.xmlunit.version>2.14.0</dep.xmlunit.version>
+    <dep.xmlunit.version>2.14.1</dep.xmlunit.version>
 
     <!-- utilities -->
     <dep.commons-lang3.version>3.22.0</dep.commons-lang3.version>
@@ -99,9 +99,9 @@
     <plg.dependency.version>3.11.0</plg.dependency.version>
     <plg.deploy.version>3.2.0</plg.deploy.version>
     <plg.enforcer.version>3.7.0</plg.enforcer.version>
-    <plg.failsafe.version>3.6.1</plg.failsafe.version>
+    <plg.failsafe.version>3.7.0</plg.failsafe.version>
     <plg.flatten.version>1.10.1</plg.flatten.version>
-    <plg.git-commit-id.version>10.0.2</plg.git-commit-id.version>
+    <plg.git-commit-id.version>10.1.1</plg.git-commit-id.version>
     <plg.gpg.version>3.2.8</plg.gpg.version>
     <plg.install.version>3.2.0</plg.install.version>
     <plg.jacoco.version>0.8.16</plg.jacoco.version>
@@ -116,11 +116,11 @@
     <plg.scm.version>2.2.1</plg.scm.version>
     <plg.shade.version>3.6.2</plg.shade.version>
     <plg.site.version>3.22.0</plg.site.version>
-    <plg.source.version>3.4.0</plg.source.version>
+    <plg.source.version>3.5.0</plg.source.version>
     <plg.spotless-biome.version>1.9.4</plg.spotless-biome.version>
     <plg.spotless.version>3.12.0</plg.spotless.version>
-    <plg.surefire-report.version>3.6.1</plg.surefire-report.version>
-    <plg.surefire.version>3.6.1</plg.surefire.version>
+    <plg.surefire-report.version>3.7.0</plg.surefire-report.version>
+    <plg.surefire.version>3.7.0</plg.surefire.version>
     <plg.taglist.version>3.3.1</plg.taglist.version>
     <plg.toolchains.version>3.3.0</plg.toolchains.version>
     <plg.versions.version>2.26.0</plg.versions.version>
