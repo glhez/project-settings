@@ -89,23 +89,40 @@ Each project must define the following repositories:
 ```xml
 <repositories>
   <repository>
-    <id>github-glhez-repo-dep</id>
-    <url>https://raw.githubusercontent.com/glhez/maven-repository/master/releases/</url>
-    <snapshots> <enabled>false</enabled> </snapshots>
+    <snapshots>
+      <enabled>false</enabled>
+    </snapshots>
+    <id>github-glhez-repository-releases</id>
+    <url>https://glhez.github.io/maven-repository/releases</url>
+  </repository>
+  <repository>
+    <snapshots>
+      <enabled>true</enabled>
+    </snapshots>
+    <id>github-glhez-repository-snapshots</id>
+    <url>https://glhez.github.io/maven-repository/snapshots</url>
   </repository>
 </repositories>
+
 <pluginRepositories>
   <pluginRepository>
-    <id>github-glhez-repo-plugin</id>
-    <url>https://raw.githubusercontent.com/glhez/maven-repository/master/releases/</url>
-    <snapshots> <enabled>false</enabled> </snapshots>
+    <snapshots>
+      <enabled>false</enabled>
+    </snapshots>
+    <id>github-glhez-repository-plugin-releases</id>
+    <url>https://glhez.github.io/maven-repository/releases</url>
+  </pluginRepository>
+  <pluginRepository>
+    <snapshots>
+      <enabled>true</enabled>
+    </snapshots>
+    <id>github-glhez-repository-plugin-snapshots</id>
+    <url>https://glhez.github.io/maven-repository/snapshots</url>
   </pluginRepository>
 </pluginRepositories>
 ```
 
 [1]: https://github.com/BSI-Business-Systems-Integration-AG/eclipse-settings-maven-plugin
-[2]: https://github.com/glhez/maven-repository
 [3]: https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/managing-commit-signature-verification
 [4]: https://blog.frankel.ch/github-actions-maven-releases/
-[5]: https://github.com/actions/setup-java
 
